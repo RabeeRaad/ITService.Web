@@ -1,0 +1,14 @@
+﻿@model ITService.Web.Models.Service
+
+@{
+    ViewData["Title"] = "Service Details";
+}
+
+<h1 class="mb-4">@Model.Name</h1>
+
+<p>@Model.Description</p>
+
+<p><strong>Price:</strong> €@Model.Price</p>
+<p><strong>Duration:</strong> @Model.DurationMinutes minutes</p>
+
+<a asp-controller="Services" asp-action="Index" class="btn btn-secondary">Back to Services</a>
